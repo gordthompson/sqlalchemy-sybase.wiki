@@ -15,7 +15,7 @@ import urllib
 from sqlalchemy import create_engine
 connection_string = (
     'DRIVER=SAP ASE ODBC driver;'
-    'SERVER=192.168.0.191;'
+    'SERVER=centos7-vm01;'
     'PORT=5000;'
     'UID=scott;PWD=tiger;'
     'DATABASE=mydatabase;'
