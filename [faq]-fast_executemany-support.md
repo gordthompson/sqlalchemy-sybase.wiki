@@ -1,0 +1,1 @@
+As of [version 1.0.2](https://github.com/gordthompson/sqlalchemy-sybase/releases/tag/1.0.2), this dialect supports pyodbc's [fast_executemany](https://github.com/mkleehammer/pyodbc/wiki/Features-beyond-the-DB-API#fast_executemany) feature when working with the SAP ASE ODBC driver. Note that current versions of FreeTDS ODBC *do not* work with fast_executemany.
