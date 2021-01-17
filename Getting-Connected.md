@@ -1,4 +1,4 @@
-## Connecting with an ODBC DSN
+## ODBC DSN Connections
 
 As with other SQLAlchemy dialects that use ODBC, connecting via a DSN is the preferred method. Create the DSN and then refer to it in your connection URI like so:
 
@@ -24,3 +24,14 @@ connection_string = (
 connection_uri = f"sybase+pyodbc:///?odbc_connect={urllib.parse.quote_plus(connection_string)}"
 engine = create_engine(connection_uri)
 ```
+
+## Hostname Connections
+
+Connection URIs of the form
+
+```
+sybase+pyodbc://scott:tiger@host_name:port/database_name?driver=driver_name
+```
+
+are not supported by this dialect. Use one of the other methods.
+
